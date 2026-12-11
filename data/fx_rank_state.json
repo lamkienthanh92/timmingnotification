@@ -17,7 +17,7 @@
    "tp": 0.5464700104538295,
    "lots": 0.11,
    "kcb": false,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "pair": "AUD/JPY",
@@ -36,26 +36,7 @@
    "tp": 107.41041049531133,
    "lots": 0.08,
    "kcb": false,
-   "checked": "2026-12-09"
-  },
-  {
-   "pair": "AUD/USD",
-   "side": 1,
-   "ccys": [
-    "AUD",
-    "USD"
-   ],
-   "signal_date": "2026-12-04",
-   "status": "mo",
-   "sl_dist": 0.005601526418140026,
-   "tp_sigma": 1.33051202522092,
-   "entry": 0.65823,
-   "entry_date": "2026-12-07",
-   "sl": 0.6526284735818599,
-   "tp": 0.6670463505456553,
-   "lots": 0.09,
-   "kcb": false,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   }
  ],
  "closed": [
@@ -331,6 +312,19 @@
    "R": -1.0,
    "ly_do": "SL",
    "kcb": false
+  },
+  {
+   "pair": "AUD/USD",
+   "side": 1,
+   "ccys": [
+    "AUD",
+    "USD"
+   ],
+   "entry_date": "2026-12-07",
+   "exit_date": "2026-12-10",
+   "R": -1.0,
+   "ly_do": "SL",
+   "kcb": false
   }
  ],
  "last_signal": {
@@ -359,5 +353,5 @@
   ]
  },
  "last_bar": "",
- "last_run": "2026-12-10T14:38:21+00:00"
+ "last_run": "2026-12-11T15:27:38+00:00"
 }

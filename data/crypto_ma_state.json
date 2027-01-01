@@ -1,16 +1,16 @@
 {
- "thang": "2026-12",
+ "thang": "2027-01",
  "top10": [
   "BTC",
   "ETH",
   "SOL",
   "ZEC",
   "XRP",
-  "NEAR",
   "BNB",
-  "PEPE",
-  "DOGE",
-  "UNI"
+  "NEAR",
+  "NVDAB",
+  "HYPE",
+  "SOXLB"
  ],
  "dang_giu": {
   "PEPE": {
@@ -32,6 +32,10 @@
   "BNB": {
    "ngay_vao": "2026-12-31",
    "gia_vao": 463.7
+  },
+  "HYPE": {
+   "ngay_vao": "2027-01-01",
+   "gia_vao": 70.06
   }
  },
  "lich_su": [
@@ -84,5 +88,5 @@
    "lai_pct": -8.86
   }
  ],
- "ngay_xu_ly": "2026-12-30"
+ "ngay_xu_ly": "2026-12-31"
 }

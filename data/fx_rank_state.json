@@ -1,5 +1,42 @@
 {
- "positions": [],
+ "positions": [
+  {
+   "pair": "NZD/JPY",
+   "side": 1,
+   "ccys": [
+    "NZD",
+    "JPY"
+   ],
+   "signal_date": "2027-01-01",
+   "status": "cho_vao",
+   "sl_dist": 0.6279693338417804,
+   "tp_sigma": 1.452448690561557,
+   "entry": null,
+   "entry_date": "",
+   "sl": null,
+   "tp": null,
+   "lots": 0.13,
+   "kcb": false
+  },
+  {
+   "pair": "EUR/JPY",
+   "side": 1,
+   "ccys": [
+    "EUR",
+    "JPY"
+   ],
+   "signal_date": "2027-01-01",
+   "status": "cho_vao",
+   "sl_dist": 0.987280196469588,
+   "tp_sigma": 1.0400875377020609,
+   "entry": null,
+   "entry_date": "",
+   "sl": null,
+   "tp": null,
+   "lots": 0.08,
+   "kcb": false
+  }
+ ],
  "closed": [
   {
    "pair": "NZD/JPY",
@@ -367,18 +404,18 @@
   }
  ],
  "last_signal": {
-  "ngay": "2026-12-25",
+  "ngay": "2027-01-01",
   "xep_hang": {
-   "USD": 4.04,
-   "EUR": -2.39,
-   "GBP": -0.61,
-   "JPY": 3.92,
-   "CHF": -2.56,
-   "CAD": 2.7,
-   "AUD": -2.45,
-   "NZD": -2.64
+   "USD": 5.31,
+   "EUR": -2.85,
+   "GBP": -0.69,
+   "JPY": 4.96,
+   "CHF": -2.58,
+   "CAD": 2.18,
+   "AUD": -2.27,
+   "NZD": -4.07
   },
-  "phan_tan": 3.037,
+  "phan_tan": 3.675,
   "nguong": 2.277,
   "bo_tuan": false,
   "tam_dung": [
@@ -386,7 +423,7 @@
   ],
   "mua": [
    "NZD",
-   "CHF"
+   "EUR"
   ],
   "ban": [
    "USD",
@@ -394,5 +431,5 @@
   ]
  },
  "last_bar": "",
- "last_run": "2027-01-01T07:20:38+00:00"
+ "last_run": "2027-01-02T06:51:59+00:00"
 }
